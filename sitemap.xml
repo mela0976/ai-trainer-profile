@@ -1,13 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mela0976.github.io/ai-trainer-profile/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mela0976.github.io/ai-trainer-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mela0976.github.io/ai-trainer-profile/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mela0976.github.io/ai-trainer-profile/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mela0976.github.io/ai-trainer-profile/"/>
     <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/assets/portrait.jpg</image:loc></image:image>
     <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/assets/og-image.jpg</image:loc></image:image>
     <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/projects/decision-city/images/scene.jpg</image:loc></image:image>
     <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/projects/echowall/images/scene.jpg</image:loc></image:image>
     <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/projects/line-crm/images/scene.jpg</image:loc></image:image>
     <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/assets/multimodal-prompting-scene.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mela0976.github.io/ai-trainer-profile/en/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mela0976.github.io/ai-trainer-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mela0976.github.io/ai-trainer-profile/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mela0976.github.io/ai-trainer-profile/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mela0976.github.io/ai-trainer-profile/"/>
+    <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/assets/og-image-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mela0976.github.io/ai-trainer-profile/ja/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mela0976.github.io/ai-trainer-profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mela0976.github.io/ai-trainer-profile/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mela0976.github.io/ai-trainer-profile/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mela0976.github.io/ai-trainer-profile/"/>
+    <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/assets/og-image-ja.jpg</image:loc></image:image>
   </url>
 </urlset>

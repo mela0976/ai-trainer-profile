@@ -872,3 +872,23 @@ html.reel-immersive .mobile-actions { transform: translateY(110%); }
   .faq-list { margin-top: 32px; }
   .faq-item h3 { font-size: 17px; }
 }
+
+/* Language switcher */
+.nav-lang { display: inline-flex; align-items: center; margin-left: 6px; padding-left: 10px; border-left: 1px solid var(--line-soft); }
+.nav-lang a { display: inline-flex; min-width: 40px; min-height: 44px; align-items: center; justify-content: center; border-radius: 999px; color: var(--soft-muted, var(--muted)); font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: .04em; transition: background-color .18s ease, color .18s ease; }
+.nav-lang a:hover, .nav-lang a:focus-visible { background: var(--surface); color: var(--blue); }
+.nav-lang a[aria-current="page"] { color: var(--ink); }
+@media (max-width: 760px) {
+  .nav-lang { margin: 8px 0 0; padding: 10px 0 0 4px; border-left: 0; border-top: 1px solid var(--line-soft); }
+  .nav-lang a { min-width: 52px; }
+}
+
+/* English & Japanese pages */
+:root:lang(en) { --chinese: "Google Sans Flex", "Noto Sans TC", sans-serif; }
+:root:lang(ja) { --chinese: "Noto Sans JP", "Google Sans Flex", sans-serif; --sans: "Google Sans Flex", "Noto Sans JP", sans-serif; }
+html:lang(en) .hero h1 .hero-name-zh { font-family: var(--sans); font-size: clamp(54px, 6.6vw, 96px); letter-spacing: -.035em; line-height: 1.02; }
+@media (max-width: 760px) { html:lang(en) .hero h1 .hero-name-zh { font-size: clamp(48px, 14vw, 72px); } }
+html:lang(en) .hero-role, html:lang(en) h2, html:lang(en) h3 { letter-spacing: -.005em; }
+html:lang(en) :where(p, li, h2, h3) , html:lang(ja) :where(p, li, h2, h3) { overflow-wrap: break-word; }
+@media (max-width: 760px) { html:lang(en) .desktop-break, html:lang(ja) .desktop-break { display: none; } }
+html:lang(ja) :where(h1, h2, h3, .hero-role, .scene-end-title) { word-break: auto-phrase; }

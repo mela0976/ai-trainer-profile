@@ -12,7 +12,7 @@ GitHub：https://github.com/mela0976
 python3 -m http.server 4173
 ```
 
-`index.html` 為內容；`style.css` 為版面；`app.js` 為情境切換、手機導覽與分享互動；`cinema.js` 為作品區電影捲動（GSAP ScrollTrigger + Lenis，CDN 載入失敗或開啟「減少動態效果」時退回原生橫向捲動）。`sitemap.xml`、`llms.txt` 與頁內 JSON-LD 供搜尋引擎與 AI 引用。GitHub Pages 從 main 根目錄部署。Google Sites 以整頁嵌入此網站，更新GitHub Pages後即可顯示新版。
+`index.html` 為繁中內容；英文版 `en/index.html` 與日文版 `ja/index.html` 由 `python3 tools/build_i18n.py` 從繁中版產生（譯文在該腳本裡，改了繁中內容要重跑；原稿字串對不上時腳本會停下並列出來），不要直接改產生的檔案。`style.css` 為版面；`app.js` 為情境切換、手機導覽與分享互動；`cinema.js` 為作品區電影捲動（GSAP ScrollTrigger + Lenis，CDN 載入失敗或開啟「減少動態效果」時退回原生橫向捲動）。`sitemap.xml`、`llms.txt` 與頁內 JSON-LD 供搜尋引擎與 AI 引用。GitHub Pages 從 main 根目錄部署。Google Sites 以整頁嵌入此網站，更新GitHub Pages後即可顯示新版。
 
 AI Agent 工作台為流程示意，不呼叫實際模型。教學規模依本人原站累積紀錄，非即時統計。
 
