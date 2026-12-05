@@ -1,0 +1,30 @@
+# 蔡政霖 Cheng-Lin Tsai
+
+> Dentsu Staff AI Engineer，長庚醫院 IRB 獨立諮詢專家，曾任台灣人工智慧學校基金會技術發展處技術總監。設計能運用知識、串接工具的 AI Agent，並以企業內訓協助團隊把生成式 AI 用進日常工作。所在地：台灣台北。
+
+## 專業領域
+
+- AI Agent 機會與治理盤點：情境排序、準備度評估、治理原則
+- Workflow 共創：流程拆解、人機協作、工作坊共創
+- RAG 與 AI Agent 原型：知識檢索、任務規劃與工具使用的可驗證原型
+- 團隊賦能：主管培育、情境實作、內部能力建立
+- 技術範圍：Agentic AI、RAG、LangChain、LLM 微調，以及 GCP、Okta、Microsoft 365 的企業整合
+
+## 教學與企業內訓
+
+依原站累積紀錄（2026/11/04 讀取，非即時統計）：72 場活動、606 授課小時、7,308 參與人次。
+授課單位包括玉山金控、廣達電腦、中華電信電信學院、統一超商、遠東集團、國衛院、政大 EMBA 華山論劍社、台灣人工智慧學校、Google 數位人才探索計畫 × AIA。
+所設計的大型語言模型進階課程獲馬來西亞 AI Nusantara 採用，並協助 30 位大學教授來台進行四天種子師資培訓（依 LinkedIn 公開分享）。
+
+## 產品與專案
+
+- [決策之城 Decision City](https://mela0976.github.io/decision-city-play/)：瀏覽器互動遊戲。選一個代理商職能，騎機車在台北信義區過完一個工作天，一天走過九年。
+- [EchoWall 回聲牆](https://github.com/mela0976/ai-trainer-profile/tree/main/projects/echowall)：演講、教學與工作坊的即時問答工具，連結主持人、聽眾與投影畫面。
+- [LINE AI 助理](https://github.com/mela0976/ai-trainer-profile/tree/main/projects/line-crm)：整合 LINE 對話、知識問答、真人接手與 CRM 看板。
+
+## 聯絡
+
+- 個人網站：https://mela0976.github.io/ai-trainer-profile/
+- Email：f901107@gmail.com
+- LinkedIn：https://www.linkedin.com/in/cheng-lin-tsai/
+- GitHub：https://github.com/mela0976

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mela0976.github.io/ai-trainer-profile/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/assets/portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/assets/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/projects/decision-city/images/scene.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/projects/echowall/images/scene.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/projects/line-crm/images/scene.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mela0976.github.io/ai-trainer-profile/assets/multimodal-prompting-scene.jpg</image:loc></image:image>
+  </url>
+</urlset>
