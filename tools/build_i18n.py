@@ -460,7 +460,7 @@ def jsonld(lang):
         faq.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a or CONTACT[lang][1]}})
     graph = [
         {"@type": "ProfilePage", "@id": url + "#profile", "url": url, "name": m["title"], "inLanguage": tag,
-         "isPartOf": {"@id": BASE + "#website"}, "mainEntity": {"@id": person}, "dateModified": "2026-12-05"},
+         "isPartOf": {"@id": BASE + "#website"}, "mainEntity": {"@id": person}, "dateModified": "2026-12-05T09:00:00+08:00"},
         {"@type": "Person", "@id": person, "name": m["name"], "alternateName": m["alt"], "url": BASE,
          "image": BASE + "assets/portrait.jpg", "email": "mailto:" + EMAIL, "jobTitle": "Staff AI Engineer",
          "worksFor": {"@type": "Organization", "name": "Dentsu"}, "description": m["person"],
