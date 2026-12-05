@@ -800,6 +800,11 @@ body { padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right,
 .scene-caption p { margin: 0; color: var(--reel-muted); font-size: 15px; line-height: 1.8; text-wrap: pretty; }
 .scene-link { display: inline-flex; width: fit-content; min-height: 44px; align-items: center; gap: 6px; color: var(--reel-accent); font-size: 15px; text-decoration: none; }
 .scene-link:hover, .scene-link:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.scene-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; }
+.scene-pitch { display: inline-flex; align-items: center; }
+.scene-lang { min-width: 44px; justify-content: center; color: var(--reel-muted); font-size: 13px; letter-spacing: .06em; }
+.scene-pitch .scene-link:first-child { margin-right: 6px; }
+.scene-lang:hover, .scene-lang:focus-visible { color: var(--reel-accent); }
 
 /* Animated mode (set by cinema.js) */
 .cine-ready .reel-track { overflow: visible; scroll-snap-type: none; will-change: transform; }

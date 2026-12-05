@@ -18,7 +18,7 @@
 
 ## 產品與專案
 
-- [決策之城 Decision City](https://mela0976.github.io/decision-city-play/)：瀏覽器互動遊戲。選一個代理商職能，騎機車在台北信義區過完一個工作天，一天走過九年。
+- [決策之城 Decision City](https://mela0976.github.io/decision-city-play/)：瀏覽器互動遊戲。選一個代理商職能，騎機車在台北信義區過完一個工作天，一天走過九年。3 分鐘作品簡報：[繁中](https://mela0976.github.io/decision-city-play/slides.html)、[English](https://mela0976.github.io/decision-city-play/slides-en.html)、[日本語](https://mela0976.github.io/decision-city-play/slides-ja.html)。
 - [EchoWall 回聲牆](https://github.com/mela0976/ai-trainer-profile/tree/main/projects/echowall)：演講、教學與工作坊的即時問答工具，連結主持人、聽眾與投影畫面。
 - [LINE AI 助理](https://github.com/mela0976/ai-trainer-profile/tree/main/projects/line-crm)：整合 LINE 對話、知識問答、真人接手與 CRM 看板。
 
